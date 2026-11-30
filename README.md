@@ -61,6 +61,6 @@ Borular sağdan sola hareket eder; skor ve seviye sol üstte, en yüksek skor sa
 
 ## Öğrenci
 
-**Ad Soyad:** ....................
+**Ad Soyad:** Esmanur Ulu
 
-**Öğrenci No:** ....................
+**Öğrenci No:** 250541132
