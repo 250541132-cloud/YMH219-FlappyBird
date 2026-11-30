@@ -38,7 +38,8 @@ Windows Forms (C#) ile geliştirilmiş Flappy Bird benzeri bir masaüstü oyunud
 
 Oyun başlamadan önce kuş havada bekler, skor ve en yüksek skor üstte görünür.
 
-![Başlangıç ekranı](screenshots/baslangic.png)
+![Başlangıç ekranı]
+(screenshots/baslangic.png)
 
 ### Oyun Sırası
 
